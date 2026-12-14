@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SeoulBite - Menu</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style> body { font-family: 'DM Sans', sans-serif; } </style>
+</head>
+<body class="bg-[#FFFDF8]">
+
+<!-- ===== 1. NAVBAR ===== -->
+<nav class="bg-[#8B1E1E] text-white px-6 md:px-16 py-4 flex justify-between items-center sticky top-0 z-50">
+  <a href="index.html" class="text-2xl font-black">Seoul<span class="text-yellow-300">Bite</span></a>
+  <div class="hidden md:flex gap-6 font-bold text-sm">
+    <a href="index.html">Home</a>
+    <a href="menu.html" class="text-yellow-300 underline underline-offset-4">Menu</a>
+    <a href="about.html">About</a>
+    <a href="#others">Others</a>
+  </div>
+  <a href="https://wa.me/6281234567890" class="bg-white text-[#8B1E1E] px-5 py-2 rounded-full font-bold text-sm">Pesan</a>
+</nav>
+
+<!-- ===== 2. JUDUL MENU  ===== -->
+<section id="daftar menu" class="text-center py-12 px-6">
+  <span class="bg-[#8B1E1E]/10 text-[#8B1E1E] font-bold text-sm px-4 py-1.5 rounded-full">MENU LENGKAP</span>
+  <h1 class="text-4xl md:text-5xl font-black text-[#8B1E1E] mt-4">Semua Menu SeoulBite</h1>
+  <p class="text-gray-500 mt-2">Pilih yang kamu maw, langsung chat WA aja!</p>
+  <div class="flex flex-wrap justify-center gap-3 mt-7">
+    <button onclick="filterMenu('semua', this)" class="filter-btn bg-[#8B1E1E] text-white font-bold px-6 py-2 rounded-full text-sm">Semua</button>
+    <button onclick="filterMenu('topokki', this)" class="filter-btn bg-white border font-bold px-6 py-2 rounded-full text-sm">Topokki</button>
+    <button onclick="filterMenu('corndog', this)" class="filter-btn bg-white border font-bold px-6 py-2 rounded-full text-sm">Corn Dog</button>
+    <button onclick="filterMenu('drinks', this)" class="filter-btn bg-white border font-bold px-6 py-2 rounded-full text-sm">Drinks</button>
+  </div>
+</section>
+
+<!-- ===== 3. LIST MENU ===== -->
+<section class="px-6 md:px-16 pb-16 max-w-7xl mx-auto">
+  <!-- TOPOKKI -->
+  <div id="cat-topokki">
+    <h2 class="text-2xl font-black text-[#8B1E1E] mb-5">🔥 Topokki</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border"><img src="original topoki.jpeg" class="w-full h-[260px] object-cover"><div class="p-5"><div class="flex justify-between items-center"><h3 class="text-xl font-bold text-[#8B1E1E]">Original Topokki</h3><span class="font-bold">Rp 36.000</span></div><p class="mt-2 text-gray-600 text-sm min-h-[48px]">Tteok kenyal + odeng, saus gochujang pedas manis otentik.</p><button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button></div></div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border"><img src="rose topoki.jpeg" class="w-full h-[260px] object-cover"><div class="p-5"><div class="flex justify-between items-center"><h3 class="text-xl font-bold text-[#8B1E1E]">Rose Topokki</h3><span class="font-bold">Rp 42.000</span></div><p class="mt-2 text-gray-600 text-sm min-h-[48px]">Topokki creamy pedas, ada keju + krim susu nya. Best seller!</p><button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button></div></div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border"><img src="topiki chess.jpeg" class="w-full h-[260px] object-cover"><div class="p-5"><div class="flex justify-between items-center"><h3 class="text-xl font-bold text-[#8B1E1E]">Cheese Topokki</h3><span class="font-bold">Rp 45.000</span></div><p class="mt-2 text-gray-600 text-sm min-h-[48px]">Topokki dibanjir keju mozarella melar, gurih banget.</p><button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button></div></div>
+    </div>
+  </div>
+  <!-- CORN DOG -->
+  <div id="cat-corndog">
+    <h2 class="text-2xl font-black text-[#8B1E1E] mb-5">🌭 Corn Dog</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border"><img src="mozarella corn dog.jpeg" class="w-full h-[260px] object-cover"><div class="p-5"><div class="flex justify-between items-center"><h3 class="text-xl font-bold text-[#8B1E1E]">Mozzarella Corn Dog</h3><span class="font-bold">Rp 28.000</span></div><p class="mt-2 text-gray-600 text-sm min-h-[48px]">Full keju mozarella melar, crispy di luar, lumer di dalam.</p><button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button></div></div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border"><img src="potato corn dog.jpeg" class="w-full h-[260px] object-cover"><div class="p-5"><div class="flex justify-between items-center"><h3 class="text-xl font-bold text-[#8B1E1E]">Potato Corn Dog</h3><span class="font-bold">Rp 32.000</span></div><p class="mt-2 text-gray-600 text-sm min-h-[48px]">Dilapisin kentang crispy, isinya sosis + keju. Kenyang pol!</p><button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button></div></div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border"><img src="cokelat corn dog.jpeg" class="w-full h-[260px] object-cover"><div class="p-5"><div class="flex justify-between items-center"><h3 class="text-xl font-bold text-[#8B1E1E]">Choco Corn Dog</h3><span class="font-bold">Rp 30.000</span></div><p class="mt-2 text-gray-600 text-sm min-h-[48px]">Corn dog manis isi coklat lumer, buat yang ga suka pedas.</p><button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button></div></div>
+    </div>
+  </div>
+  <!-- DRINKS -->
+  <div id="cat-drinks">
+    <h2 class="text-2xl font-black text-[#8B1E1E] mb-5">🥤 Drinks</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border"><img src="stroweberi milk.jpeg" class="w-full h-[260px] object-cover"><div class="p-5"><div class="flex justify-between items-center"><h3 class="text-xl font-bold text-[#8B1E1E]">Strawberry Milk</h3><span class="font-bold">Rp 20.000</span></div><p class="mt-2 text-gray-600 text-sm min-h-[48px]">Perpaduan susu creamy+strobery yang manis dan sedikit asam,bikin rasanya makin fresh.</p><button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button></div></div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border"><img src="banana milk.jpeg" class="w-full h-[260px] object-cover"><div class="p-5"><div class="flex justify-between items-center"><h3 class="text-xl font-bold text-[#8B1E1E]">Banana Milk</h3><span class="font-bold">Rp 20.000</span></div><p class="mt-2 text-gray-600 text-sm min-h-[48px]">Susu segar + rasa pisang yang manis,creamy-nya pas banget!.</p><button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button></div></div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border"><img src="banana choco.jpeg" class="w-full h-[260px] object-cover"><div class="p-5"><div class="flex justify-between items-center"><h3 class="text-xl font-bold text-[#8B1E1E]">Banana Choco Milk</h3><span class="font-bold">Rp 22.000</span></div><p class="mt-2 text-gray-600 text-sm min-h-[48px]">Perpaduan pisang+cokelat yang bikin rasa makin special!.</p><button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button></div></div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border"><img src="water.jpeg" class="w-full h-[260px] object-cover"><div class="p-5"><div class="flex justify-between items-center"><h3 class="text-xl font-bold text-[#8B1E1E]">Water</h3><span class="font-bold">Rp 5.000</span></div><p class="mt-2 text-gray-600 text-sm min-h-[48px]">Bukan sekedar air pitih.ini teman terbaik buat nemenin harimu. Fresh,dingin,dan bikin nagih kesegarannya.</p><button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button></div></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. ORDER ONLINE G ===== -->
+<section class="bg-[#C00000] text-white px-6 md:px-16 py-16">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl md:text-5xl font-black leading-tight">Beli dimana saja,<br>pesan kapan saja</h2>
+    <h3 class="text-2xl font-black mt-4">Tersedia order online</h3>
+    <div class="bg-white rounded-xl px-5 py-3 flex items-center gap-5 mt-6 w-fit shadow-lg">
+      <span class="text-black font-black text-sm">gofood</span>
+      <span class="text-orange-500 font-black text-sm">ShopeeFood</span>
+      <span class="text-green-600 font-black text-sm">GrabFood</span>
+    </div>
+    <p class="font-bold text-sm mt-8">Kamu juga bisa kunjungi outlet SeoulBite -</p>
+    <a href="#others" class="inline-block mt-3 bg-white text-[#C00000] font-black text-sm px-6 py-2.5 rounded-full">LOCATION</a>
+  </div>
+</section>
+
+<!-- ===== 5. OTHERS  ===== -->
+<section id="others" class="bg-[#8B1E1E] text-white px-6 md:px-16 py-16">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-4xl font-black">Others</h2>
+    <p class="text-white/70 mt-2">Kenalan dulu sama SeoulBite!</p>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10 text-left">
+      <div class="bg-white/10 rounded-2xl p-6"><h3 class="font-black text-xl">About Us</h3><p class="text-white/80 text-sm leading-relaxed mt-3">SeoulBite lahir dari kecintaan sama street food Korea. Terinspirasi dari REDDOG, kami pengen bawa rasa Korea yang otentik ke Bandung.</p></div>
+      <div class="bg-white/10 rounded-2xl p-6"><h3 class="font-black text-xl">Lokasi & Jam Buka</h3><p class="text-white/80 text-sm leading-relaxed mt-3">Jl. Merdeka No. 123, Bandung<br>Senin - Minggu<br>10.00 - 21.00 WIB</p></div>
+      <div class="bg-white/10 rounded-2xl p-6"><h3 class="font-black text-xl">Hubungi Kami</h3><p class="text-white/80 text-sm leading-relaxed mt-3">IG: @seoulbite.bdg<br>WA: 0812-3456-7890<br>TikTok: @seoulbite</p><a href="https://wa.me/6281234567890" class="inline-block mt-4 bg-white text-[#8B1E1E] font-bold text-sm px-5 py-2 rounded-full">Chat WhatsApp</a></div>
+    </div>
+    <div class="border-t border-white/20 mt-12 pt-6">
+      <p class="font-black text-lg">Seoul<span class="text-yellow-300">Bite</span></p>
+      <p class="text-white/60 text-xs mt-1">© 2026 SeoulBite •  Dibuat dengan ❤️ di Bandung</p>
+      <a href="index.html" class="inline-block mt-4 bg-white text-[#8B1E1E] font-bold px-6 py-2 rounded-full text-sm">← Balik ke Home</a>
+    </div>
+  </div>
+</section>
+
+<!-- OTAK NYA FILTER -->
+<script>
+function filterMenu(kategori, tombol) {
+  document.querySelectorAll('.filter-btn').forEach(function(btn) {
+    btn.classList.remove('bg-[#8B1E1E]', 'text-white');
+    btn.classList.add('bg-white');
+  });
+  tombol.classList.remove('bg-white');
+  tombol.classList.add('bg-[#8B1E1E]', 'text-white');
+  let semua = ['topokki','corndog','drinks'];
+  semua.forEach(function(cat) {
+    let el = document.getElementById('cat-' + cat);
+    if (!el) return;
+    if (kategori === 'semua' || kategori === cat) { el.style.display = 'block'; } else { el.style.display = 'none'; }
+  });
+}
+</script>
+
+</body>
+</html>

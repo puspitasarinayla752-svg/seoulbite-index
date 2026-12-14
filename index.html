@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SeoulBite</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style> body { font-family: 'DM Sans', sans-serif; } </style>
+</head>
+<body class="bg-[#8B1E1E]">
+
+<!-- ===== NAVBAR ===== -->
+<nav class="bg-[#8B1E1E] text-white px-6 md:px-16 py-4 flex justify-between items-center sticky top-0 z-50">
+      <a href="index.html" class="text-2x1 font-black">Seoul<span class="text-yellow-300">Bite</span></a>
+  <div class="hidden md:flex gap-6 font-bold">
+      <a href="index.html" class="text-yellow-300 undurline undurline-offset-4">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="#others">others</a>
+  </div>
+      <a href="about.html" class="bg-white text-[#8B1E1E] px-5 py-2 rounded-full font-bold text-sm">Pesan</a>
+      </nav>
+
+<!-- ===== 1. HOME ===== -->
+<section id="home" class="text-white px-6 md:px-16 py-16 md:py-20">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+  <div>
+      <span class="bg-white/20 text-sm font-bold px-4 py-1.5 rounded-full">Korean Street Food • Bandung</span>
+      <h1 class="text-5xl md:text-6xl font-black leading-tight mt-5">SeoulBite<br><span class="text-yellow-300">Rasa Korea,</span><br>Harga Anak Kost!</h1>
+      <p class="mt-4 text-white/80 text-lg leading-relaxed">Tteokbokki pedas manis, corn dog mozarella melar, sama Banana & Strawberry Milk yang creamy. Fresh, halal, bikin nagih!</p>
+  <div class="flex gap-4 mt-7">
+        <a href="#menu" class="bg-white text-[#8B1E1E] font-bold px-7 py-3 rounded-full">Pesan Sekarang</a>
+        <a href="menu.html" class="border-2 border-white/50 font-bold px-7 py-3 rounded-full">Lihat Menu</a>
+    </div>
+  </div>
+  <div class="relative">
+      <img src="topoki.jpeg" class="w-full h-[420px] object-cover rounded-[2rem] shadow-2xl">
+  <div class="absolute -bottom-5 -left-5 bg-white text-black rounded-2xl p-4 shadow-xl flex items-center gap-3">
+        <img src="corndog.jpeg" class="w-12 h-12 rounded-full object-cover">
+        <div><p class="font-bold text-sm">Mozzarella Corn Dog</p><p class="text-[#8B1E1E] font-bold text-sm">Rp 28.000 • Best Seller!</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU FAVORIT  ===== -->
+<section id="menu" class="bg-[#FFFDF8] text-[#8B1E1E] px-6 md:px-16 py-16">
+  
+  <div class="text-center mb-12">
+    <h2 class="text-4xl font-black tracking-wide">KENAPA SEOULBITE?</h2>
+    <p class="text-gray-500 mt-2 text-sm">Menu Favorit kita dibuat kaya di Korea asli!</p>
+  </div>
+
+  <!-- gambar-->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center max-w-6xl mx-auto">
+
+    <!-- KIRI -->
+    <div class="flex flex-col gap-12 text-right">
+      <!-- KIRI ATAS -->
+      <div>
+        <h3 class="text-2xl font-black leading-tight">DARI BAHAN MENTAH<br>YANG BERKUALITAS</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mt-2">SeoulBite memilih bahan-bahan yang terbaik agar kualitas makanan terjaga dan membuat rasa dan aroma otentik</p>
+      </div>
+      <!-- KIRI BAWAH -->
+      <div>
+        <h3 class="text-2xl font-black leading-tight">FREE FLOW<br>TOPPING</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mt-2">Customer bebas mengambil dan memilih saus dan powder sesuka hati!</p>
+      </div>
+    </div>
+
+<!-- TENGAH - GAMBAR -->
+<div class="flex flex-col items-center gap-4 w-full max-w-[320px] mx-auto">
+  <div class="flex items-center justify-center gap-4">
+    <img src="corn dog.jpeg" class="w-[105px] h-[165px] object-cover rounded-[20px]">
+    <img src="topokki.jpeg" class="w-[159px] h-[165px] object-cover rounded-[20px]">
+  </div>
+  <button class="mt-10 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Lihat Menu</button>
+</div>
+
+    <!-- KANAN -->
+    <div class="flex flex-col gap-12 text-left">
+      <!-- KANAN ATAS -->
+      <div>
+        <h3 class="text-2xl font-black leading-tight">DIRECTLY MADE<br>FROM ORDER</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mt-2">Mengolah makanan langsung saat customer memesan makanan, sehingga kualitas produk lebih fresh dan lebih enak untuk disantap langsung</p>
+      </div>
+      <!-- KANAN BAWAH -->
+      <div>
+        <h3 class="text-2xl font-black leading-tight">AUTHENTIC DISH<br>FROM KOREA</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mt-2">Menyajikan produk otentik dari Korea. Saat ini terdapat Korean Snack, Topokki, dan Chicken dengan resep khas makanan Korea</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!--  3 KARTU MENU  -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-16">
+    <!-- STRAWBERRY -->
+    <div class="bg-white rounded-2xl overflow-hidden shadow-md border">
+      <img src="stoberi.jpeg" class="w-full h-[260px] object-cover">
+      <div class="p-5">
+        <div class="flex justify-between items-center"><h3 class="text-xl font-bold">Strawberry Milk</h3><span class="font-bold">Rp 20.000</span></div>
+        <p class="mt-2 text-gray-600 text-sm leading-relaxed min-h-[48px]">Susu stroberi Korea yang creamy, manisnya pas, seger banget.</p>
+        <button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button>
+      </div>
+    </div>
+    <!-- BANANA  -->
+    <div class="bg-white rounded-2xl overflow-hidden shadow-md border">
+      <img src="banana.jpeg" class="w-full h-[260px] object-cover">
+      <div class="p-5">
+        <div class="flex justify-between items-center"><h3 class="text-xl font-bold">Banana Milk</h3><span class="font-bold">Rp 20.000</span></div>
+        <p class="mt-2 text-gray-600 text-sm leading-relaxed min-h-[48px]">Susu Banana Korea yang creamy, manisnya pas, seger banget.</p>
+        <button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button>
+      </div>
+    </div>
+    <!-- TTEOKBOKKI -->
+    <div class="bg-white rounded-2xl overflow-hidden shadow-md border">
+      <img src="original.jpeg" class="w-full h-[260px] object-cover">
+      <div class="p-5">
+        <div class="flex justify-between items-center"><h3 class="text-xl font-bold">Tteokbokki</h3><span class="font-bold">Rp 36.000</span></div>
+        <p class="mt-2 text-gray-600 text-sm leading-relaxed min-h-[48px]">Tteok kenyal dengan saus gochujang pedas manis yang otentik.</p>
+        <button class="mt-4 w-full bg-[#8B1E1E] text-white font-bold py-2 rounded-full">Pesan</button>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- =====  HALAL CERTIFIED  ===== -->
+<section id="others" class="bg-[#C00000] text-white overflow-hidden">
+
+  <!-- BANNER HALAL CERTIFIED -->
+  <div class="relative flex items-center justify-center py-16 md:py-20 px-6">
+    
+    <!-- GAMBAR KIRI - CORN DOG -->
+    <img src="pake bungkus.png" class="hidden md:block absolute left-0 top-0 h-full w-[35%] object-cover">
+    
+    <!-- GAMBAR KANAN - CORN DOG POTONG -->
+    <img src="lumer.png" class="hidden md:block absolute right-0 top-0 h-full w-[30%] object-cover">
+
+    <!-- TULISAN TENGAH -->
+    <div class="relative z-10 text-center">
+      <h2 class="text-5xl md:text-7xl font-black tracking-tight drop-shadow-lg">HALAL<br class="md:hidden"> CERTIFIED</h2>
+      <p class="mt-3 text-white/90 font-bold">100% Halal • Fresh • Aman buat semua!</p>
+      <!-- LOGO HALAL KECIL -->
+      <span class="inline-block mt-4 bg-white text-[#C00000] font-black text-sm px-4 py-1.5 rounded-full">✓ HALAL 100%</span>
+    </div>
+  </div>
+
+  <!-- FOOTER MERAH - NAV BAWAH -->
+  <div class="bg-[#A80000] px-6 py-8 text-center">
+    <!-- MENU BAWAH -->
+    <div class="flex flex-wrap justify-center gap-5 md:gap-8 font-bold text-sm tracking-wide">
+      <a href="#index" class="text-yellow-300">HOME</a>
+      <a href="menu.html">MENU</a>
+      <a href="#menu">SHOP</a>
+      <a href="#others">LOCATION</a>
+      <a href="#others">NEWS</a>
+      <a href="#others">PRIVACY POLICY</a>
+      <a href="#others">OTHERS</a>
+    </div>
+
+    <!-- SOSMED -->
+    <div class="flex justify-center items-center gap-4 mt-5 text-sm">
+      <a href="mailto:seoulbite@gmail.com" class="bg-white/20 w-9 h-9 flex items-center justify-center rounded-full">✉️</a>
+      <a href="https://instagram.com/seoulbite.bdg" class="bg-white/20 w-9 h-9 flex items-center justify-center rounded-full">📸</a>
+      <span class="text-white/80">| Customer Service</span>
+      <a href="https://wa.me/6281234567890" class="font-bold underline">0812-3456-7890</a>
+    </div>
+
+    <!-- COPYRIGHT -->
+    <p class="text-white/70 text-xs mt-5">© 2026 SEOULBITE - ALL RIGHTS RESERVED</p>
+    <p class="text-white/50 text-[11px] mt-1">Dibuat dengan ❤️ di Bandung</p>
+  </div>
+
+</section>
+
+<!-- ===== 3. OTHERS ===== -->
+<section id="others" class="bg-[#8B1E1E] text-white px-6 md:px-16 py-16">
+  <div class="text-center mb-12">
+    <h2 class="text-4xl font-black">Others</h2>
+    <p class="text-white/70 mt-2">Kenalan dulu sama SeoulBite!</p>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+    <div class="bg-white/10 rounded-2xl p-6"><h3 class="font-bold text-xl mb-2">About Us</h3><p class="text-white/80 text-sm leading-relaxed">SeoulBite lahir dari kecintaan sama street food Korea. Terinspirasi dari REDDOG, kami pengen bawa rasa Korea yang autentik ke Bandung.</p></div>
+    <div class="bg-white/10 rounded-2xl p-6"><h3 class="font-bold text-xl mb-2">Lokasi & Jam Buka</h3><p class="text-white/80 text-sm leading-relaxed">Jl. Merdeka No. 123, Bandung<br>Senin - Minggu<br>10.00 - 21.00 WIB</p></div>
+    <div class="bg-white/10 rounded-2xl p-6"><h3 class="font-bold text-xl mb-2">Hubungi Kami</h3><p class="text-white/80 text-sm leading-relaxed">IG: @seoulbite.bdg<br>WA: 0812-3456-7890<br>TikTok: @seoulbite</p><a href="https://wa.me/6281234567890" class="inline-block mt-4 bg-white text-[#8B1E1E] font-bold px-5 py-2 rounded-full text-sm">Chat WhatsApp</a></div>
+  </div>
+
+  <!-- FOOTER - PALING BAWAH -->
+  <div class="text-center mt-14 border-t border-white/20 pt-6">
+    <p class="font-black">SeoulBite</p>
+    <p class="text-white/60 text-sm mt-1">© 2026 SeoulBite •  Dibuat dengan ❤️ di Bandung</p>
+  </div>
+</section>
+</body>
+</html>
